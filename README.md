@@ -47,3 +47,7 @@ python3 -m http.server 8123
 - `CNAME` contiene `poesie.egenesio.com`.
 - DNS: record CNAME `poesie` → `<utente>.github.io`.
 - Su GitHub: Settings → Pages → attiva "Enforce HTTPS".
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
